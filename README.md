@@ -1,4 +1,4 @@
-# Hack The Box Sherlock: Nematodos
+# The Hackers Lab: Nematodos
 
 Análisis forense de tráfico de red (PCAP) de un equipo Windows infectado con **NetSupport RAT** a través de una falsa actualización (FakeUpdate/ZPHP).
 
